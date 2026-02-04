@@ -1,0 +1,8 @@
+{
+  "name": "Roman Altimeter Pro",
+  "description": "Professional tactical altimeter and survival assistant. No ads, no subscriptions, no limits.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
